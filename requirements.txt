@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-dotenv
+azure-storage-blob
+azure-search-documents
+openai
+pymupdf
+docx2txt
+pypdf2
+python-docx
